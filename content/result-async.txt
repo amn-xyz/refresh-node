@@ -1,0 +1,1 @@
+New result: Hello, first text file here. Hello, second one I guess.
